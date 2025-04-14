@@ -1,7 +1,7 @@
 package encoding
 
 import (
-	"github.com/Yandex-Practicum/final-project-encoding-go/models"
+	"github.com/hive-bootcamp/final-project-encoding-go/models"
 )
 
 // JSONData тип для перекодирования из JSON в YAML

@@ -3,7 +3,7 @@ package models
 // DockerCompose is a main object in Docker-Compose file
 type DockerCompose struct {
 	Version  string   `json:"version" yaml:"version"`
-	Services Services `json:"services" yaml:"services"`
+	Services Services `json:"services" yaml:"services"` 
 }
 
 // Web is a service in Docker-Compose file
